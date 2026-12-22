@@ -5,6 +5,7 @@
 -->
 <div>Welcome to my github page.</div>>
 <div>Web Dev | Python Dev | Odoo ERP Dev</div>
+<div>Love coding games with godot</div>
 
 ## Tools
 
