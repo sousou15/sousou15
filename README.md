@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Odoo ERP Developer · Python Developer · Web Developer</b><br>
-  I build Odoo modules and web apps, and I code games with Godot.
+  I build Odoo modules and web apps. On the side, I tinker with games in Godot.
 </p>
 
 ## 🛠️ Tech stack
@@ -12,7 +12,6 @@
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
 | Area | Technologies |
 | --- | --- |
